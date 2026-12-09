@@ -1,17 +1,33 @@
-# skyverse
+# ✈️ SkyVerse
 
-A new Flutter project.
+An open-source, artistic flight-booking app built with Flutter. Every image is painted in code, every screen is animated.
 
-## Getting Started
+| Screen | What happens |
+|---|---|
+| Splash | A plane flies bottom-left → top-right, pulling layers of coloured fabric over the screen |
+| Home | Painted sunset banner, glass search bar, filter chips, animated travel cards |
+| Login | Slide-up route, floating gradient blobs, plane orbiting a globe, morphing sign-in button |
 
-This project is a starting point for a Flutter application.
+## Run it
+```bash
+flutter pub get
+flutter run
+```
+Requires Flutter 3.27+ (Dart 3.6+). No third-party packages.
 
-A few resources to get you started if this is your first Flutter project:
+## Structure
+```
+lib/
+  main.dart · theme.dart · auth.dart
+  data/destinations.dart        sample trips
+  widgets/scenery.dart          procedural landscapes (mountains / sea / city)
+  widgets/destination_card.dart
+  screens/splash_screen.dart · home_screen.dart · login_screen.dart
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Roadmap (pick one!)
+See issues labelled `good first issue`. Ideas: real flights API, real auth, search by dates, seat picker,
+boarding-pass screen, dark/light themes, localisation, more scene styles.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Contributing
+Read [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under MIT.
